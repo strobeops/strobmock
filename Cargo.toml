@@ -23,7 +23,7 @@ quinn = "0.11"
 h3 = "0.0.8"
 h3-quinn = "0.0.10"
 rcgen = "0.14"
-http = "1.5"
+http = "1.6"
 # ring-only to stay aligned with quinn's rustls-ring feature;
 # defaults (aws-lc-rs) would install two crypto providers and panic at runtime
 rustls = { version = "0.23", default-features = false, features = [
